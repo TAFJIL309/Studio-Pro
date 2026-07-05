@@ -1,0 +1,6 @@
+{
+  "name": "Studio Pro",
+  "description": "Professional-grade AI Photo Studio with generative inpainting, retouching, and premium tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
